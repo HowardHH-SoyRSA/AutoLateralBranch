@@ -1,0 +1,37 @@
+# Generated content stays local. Only reviewed source and the two model names belong in Git.
+*
+!*/
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/windows/*.cs
+!/windows/*.cmd
+!/windows/*.py
+!/tests/*.py
+!/CPU/GUIDE.md
+!/GPU/GUIDE.md
+!/CPU/requirements.txt
+!/GPU/requirements.txt
+!/CPU/app/*.py
+!/GPU/app/*.py
+!/CPU/models/Arabidopsis.safetensors
+!/CPU/models/Arabidopsis Wide.safetensors
+!/GPU/models/Arabidopsis.safetensors
+!/GPU/models/Arabidopsis Wide.safetensors
+
+# Never descend into local builds, runtime libraries or personal data.
+**/runtime/
+**/.setup-*/
+**/.venv/
+**/__pycache__/
+**/runs/
+**/study/
+**/training/
+**/verification/
+**/workspace/
+**/release/
+**/outputs/
+**/annotated/
+**/previews/
+**/examples/
+**/data/
